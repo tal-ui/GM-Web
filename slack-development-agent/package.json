@@ -1,0 +1,27 @@
+{
+  "name": "slack-development-agent",
+  "version": "1.0.0",
+  "description": "Production-ready Slack Bolt custom app for collecting and triaging Slack app development requests.",
+  "main": "app.js",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "dev": "SLACK_SOCKET_MODE=true node app.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "slack",
+    "bolt",
+    "workflow",
+    "block-kit"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@slack/bolt": "^4.7.3",
+    "dotenv": "^17.4.2",
+    "pino": "^10.3.1"
+  }
+}
