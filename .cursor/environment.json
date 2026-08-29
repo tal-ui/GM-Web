@@ -1,0 +1,16 @@
+{
+  "name": "Gem Motors - Luxury Concierge",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "npm run dev"
+    }
+  ],
+  "ports": [
+    {
+      "name": "vite",
+      "port": 3000
+    }
+  ]
+}
